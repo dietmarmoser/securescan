@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.build/
+out/
+dist/
+.env
+.env.local
+.env.production
+.env.*.local
+.vscode/
+.idea/
+*.swp
+.DS_Store
+*.log
+.deploy/
+tsconfig.tsbuildinfo
