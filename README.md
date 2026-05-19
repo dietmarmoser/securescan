@@ -3,7 +3,7 @@
 Kostenloses Security-Audit-Tool mit OWASP-Top-10-Detection, statischer Code-Analyse und API-Endpoint-Scanning.
 
 ## Features
-- **URL-Scan**: 10 OWASP-Detection-Tests (SQL-Injection, XSS, CSRF, Security Headers, SSL/TLS u.v.m.)
+- **URL-Scan**: 10 OWASP-Detection-Tests
 - **Code-Analyse**: Statische Analyse fuer Node.js, Python & PHP
 - **API-Scan**: REST-API-Endpoint-Scanning mit OpenAPI-Import
 - **Reports**: Dashboard, HTML/PDF-Export, CSV-Historie, Diff-Vergleich
